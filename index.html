@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>404 – Page Not Found</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", system-ui, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #333;
+    }
+
+    .container {
+      max-width: 480px;
+      padding: 20px;
+      animation: fadeIn 1s ease;
+    }
+
+    .gif-box img {
+      width: 100%;
+      max-width: 320px;
+      margin: auto;
+      display: block;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-top: 20px;
+    }
+
+    p {
+      font-size: 1rem;
+      margin: 12px 0 24px;
+      color: #666;
+      animation: floatText 3s ease-in-out infinite;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    a {
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      transition: 0.3s ease;
+    }
+
+    .home {
+      background: #ff9800;
+      color: white;
+    }
+
+    .home:hover {
+      background: #e68900;
+      transform: translateY(-2px);
+    }
+
+    .back {
+      border: 2px solid #ff9800;
+      color: #ff9800;
+    }
+
+    .back:hover {
+      background: #ff9800;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatText {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="gif-box">
+      <img src="gifs.gif" alt="Broken connection illustration" />
+    </div>
+
+    <h1>404</h1>
+    <p>
+      Looks like this page hasn’t been invented yet.<br />
+      Even the caveman is confused.
+    </p>
+
+    <div class="btn-group">
+      <a href="/" class="home">Go Home</a>
+      <a href="javascript:history.back()" class="back">Go Back</a>
+    </div>
+  </div>
+</body>
+</html>
